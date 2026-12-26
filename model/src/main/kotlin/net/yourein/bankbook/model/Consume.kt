@@ -16,7 +16,7 @@ import androidx.room3.PrimaryKey
     ]
 )
 data class Consume(
-    @PrimaryKey(autoGenerate = true) val id: Long,
+    @PrimaryKey(autoGenerate = true) val id: Int,
     val amount: Long,
     val memo: String,
     @ColumnInfo(name = "registered_at") val registeredAt: Long,
