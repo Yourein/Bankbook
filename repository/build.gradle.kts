@@ -26,4 +26,5 @@ dependencies {
     ksp(libs.hilt.compiler)
 
     implementation(project(":model"))
+    implementation(project(":database"))
 }
