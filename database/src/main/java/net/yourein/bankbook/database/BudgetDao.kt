@@ -24,11 +24,11 @@ interface BudgetDao {
     suspend fun deleteBudget(budget: Budget)
 
     @Query("SELECT * from Budget WHERE id = :id")
-    suspend fun getBudget(id: Int): Flow<Budget>
+    fun getBudget(id: Int): Flow<Budget>
 
     @Query("SELECT * from Budget WHERE completed = true")
-    suspend fun getActiveBudgets(): Flow<List<Budget>>
+    fun getActiveBudgets(): Flow<List<Budget>>
 
     @Query("SELECT * from Budget")
-    suspend fun getAllBudgets(): Flow<List<Budget>>
+    fun getAllBudgets(): Flow<List<Budget>>
 }
