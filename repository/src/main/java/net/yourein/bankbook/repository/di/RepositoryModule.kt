@@ -11,7 +11,5 @@ import net.yourein.bankbook.repository.BudgetRepository
 abstract class RepositoryModule {
 
     @Binds
-    abstract fun bindBudgetRepository(
-        budgetRepository: BudgetRepository,
-    ): BudgetRepository
+    abstract fun bindBudgetRepository(): BudgetRepository
 }
