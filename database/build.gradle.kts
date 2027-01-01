@@ -24,4 +24,8 @@ android {
 dependencies {
     implementation(libs.room.runtime)
     ksp(libs.room.compiler)
+    implementation(libs.hilt.android)
+    ksp(libs.hilt.compiler)
+
+    implementation(project(":model"))
 }
