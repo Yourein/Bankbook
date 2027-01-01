@@ -26,3 +26,4 @@ rootProject.name = "Bankbook"
 include(":app")
 include(":model")
 include(":database")
+include(":repository")
