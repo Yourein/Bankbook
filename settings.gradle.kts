@@ -25,3 +25,4 @@ dependencyResolutionManagement {
 rootProject.name = "Bankbook"
 include(":app")
 include(":model")
+include(":database")
