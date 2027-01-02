@@ -21,7 +21,7 @@ class BudgetRepository @Inject constructor(
     fun getBudget(id: Int): Flow<Budget> =
         budgetDao.getBudget(id)
 
-    fun getActiveBudget(): Flow<List<Budget>> =
+    fun getActiveBudgets(): Flow<List<Budget>> =
         budgetDao.getActiveBudgets()
 
     fun getAllBudgets(): Flow<List<Budget>> =

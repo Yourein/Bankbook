@@ -26,7 +26,7 @@ interface BudgetDao {
     @Query("SELECT * from Budget WHERE id = :id")
     fun getBudget(id: Int): Flow<Budget>
 
-    @Query("SELECT * from Budget WHERE completed = true")
+    @Query("SELECT * from Budget WHERE completed = false")
     fun getActiveBudgets(): Flow<List<Budget>>
 
     @Query("SELECT * from Budget")
